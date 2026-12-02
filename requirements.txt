@@ -1,0 +1,7 @@
+streamlit>=1.50
+numpy>=1.23
+scipy>=1.9
+matplotlib>=3.6
+nibabel>=5.0
+pydicom>=3.0
+pylibjpeg[all]>=2.0  # decodes JPEG / JPEG 2000 / RLE compressed DICOM

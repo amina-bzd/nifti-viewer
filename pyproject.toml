@@ -1,0 +1,16 @@
+[project]
+name = "nifti-viewer"
+version = "0.1.0"
+description = "Streamlit viewer for NIfTI and DICOM: three orthogonal views, window/level, label overlay."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
